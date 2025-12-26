@@ -14,4 +14,4 @@ function generateRuadomQuote() {
 
 generateBtn.addEventListener("click", generateRuadomQuote);
 
-generateRuadomQuote();
+// generateRuadomQuote();
